@@ -1,0 +1,16 @@
+order_id,channel,order_sum,delivery_time,rating
+1001,site,1200,22.0,4
+1002,app,2500,38.0,5
+1003,app,1800,,4
+1004,marketplace,3200,48.0,2
+1005,site,900,19.0,5
+1006,app,1500,33.0,3
+1007,site,2800,29.0,5
+1008,marketplace,45000,65.0,1
+1009,app,2100,,5
+1010,site,1700,41.0,4
+1011,marketplace,3600,57.0,2
+1012,app,1100,16.0,5
+1013,site,2400,31.0,3
+1014,site,1900,,4
+1015,marketplace,3300,52.0,2
